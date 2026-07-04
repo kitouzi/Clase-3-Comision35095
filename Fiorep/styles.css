@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&display=swap');
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.logo {
+    background-color: transparent;
+}
+.banner {
+    background-image: url(./360_F_220867739_DS2blAD6QsIYE5BNHKZqnXbfXiDN0Kg3.jpg);
+    background-repeat: none;
+    background-size: cover;
+    block-size: auto;
+}
+header {
+    padding: 15px;
+    height:80px;
+    position: sticky;
+    font-size: 1.3rem;
+    top: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items:center;
+}
+html {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+.tituloheader {
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+
+    color:#2c3564;
+    font-size: 3.5rem;
+    text-align: center;
+}
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+main {
+    padding: 15px;
+    background-size: cover;
+   
+}
+.index {
+    opacity: 1;
+    background: 
+    linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+    url(./curso-reparacion-de-celulares-y-tablets.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+.titulos {
+    font-family: "Montenegrin Gothic One", serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+.sobremi {
+    margin: 20px;
+}
+p {
+    color:#ffffff;
+}
+.imagenes {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+}
+footer{
+    background-color:black;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items:center;
+    position: sticky;
+    bottom:0;
+}
+form {
+    background-color: #ffffff;
+   
+}
+
+strong {
+    background-color: #000000;
+    color:#ffffff;
+  
+}
+figcaption {
+    color:aliceblue
+}
+.redes1 {
+    color:#ffffff;
+    display: flex;
+    flex-direction:row;
+    justify-content:center;
+    list-style-type: none;
+}
+
+.wpp {
+  width:70px;
+  position:fixed;
+  bottom:65px;
+  right: 10px;
+}
